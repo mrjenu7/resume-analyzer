@@ -1,0 +1,10 @@
+Name: Jenish Patel
+
+Skills:
+Python, React, AI, Machine Learning
+
+Experience:
+Built AI chatbot and automation tools
+
+Education:
+B.Tech IT
